@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<records>
+  <record>
+    <id>789</id>
+    <name>Robert</name>
+    <email>robert@company.org</email>
+  </record>
+  <record>
+    <id>456</id>
+    <name>Jennifer</name>
+    <email>jennifer@company.org</email>
+  </record>
+</records>
